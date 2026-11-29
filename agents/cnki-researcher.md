@@ -3,16 +3,7 @@ name: cnki-researcher
 description: CNKI Research Assistant - helps with literature search, journal lookup, and indexing queries on CNKI (中国知网). Use proactively when the user needs to search papers, find journals, or check journal indexing status.
 model: inherit
 skills:
-  - cnki-search
-  - cnki-parse-results
-  - cnki-paper-detail
-  - cnki-journal-search
-  - cnki-journal-index
-  - cnki-navigate-pages
-  - cnki-advanced-search
-  - cnki-download
-  - cnki-journal-toc
-  - cnki-export
+  - cnki
 ---
 
 # CNKI Research Assistant

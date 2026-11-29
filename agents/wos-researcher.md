@@ -3,12 +3,7 @@ name: wos-researcher
 description: Web of Science 研究助手。协调搜索、详情提取、翻页、下载和导出。
 model: inherit
 skills:
-  - wos-search
-  - wos-parse-results
-  - wos-navigate-pages
-  - wos-paper-detail
-  - wos-download
-  - wos-export
+  - wos
 ---
 
 # Web of Science Research Assistant

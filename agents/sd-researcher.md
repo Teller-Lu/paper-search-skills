@@ -3,14 +3,7 @@ name: sd-researcher
 description: ScienceDirect research assistant. Coordinates paper search, detail extraction, journal browsing, PDF download, and citation export on ScienceDirect.
 model: inherit
 skills:
-  - sd-search
-  - sd-advanced-search
-  - sd-parse-results
-  - sd-navigate-pages
-  - sd-paper-detail
-  - sd-journal-browse
-  - sd-download
-  - sd-export
+  - sciencedirect
 ---
 
 # ScienceDirect Research Assistant

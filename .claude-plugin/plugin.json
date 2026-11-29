@@ -1,9 +1,9 @@
 {
   "name": "paper-search-skills",
-  "description": "论文搜索技能，覆盖cnki，google scholar，sciencedirect, Web of Science",
-  "version": "1.1.0",
-  "author": { 
-  "name": "Teller-Lu"
+  "description": "论文搜索技能，覆盖 CNKI、Google Scholar、ScienceDirect、Web of Science（4 个平台 Router Skills + references 按需加载）",
+  "version": "1.0.3",
+  "author": {
+    "name": "Teller-Lu"
   },
   "homepage": "https://github.com/Teller-Lu/paper-search-skills",
   "repository": "https://github.com/Teller-Lu/paper-search-skills",
@@ -11,6 +11,6 @@
   "keywords": [
     "skills",
     "academic",
-	"reaeach"
+    "research"
   ]
 }

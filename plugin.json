@@ -1,0 +1,7 @@
+{
+  "name": "paper-search-skills",
+  "displayName": "Paper Search Skills",
+  "version": "1.0.3",
+  "description": "Academic literature search across CNKI, Google Scholar, ScienceDirect, and Web of Science via 4 platform router skills (Chrome DevTools MCP).",
+  "disabled": true
+}

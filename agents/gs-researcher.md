@@ -3,12 +3,7 @@ name: gs-researcher
 description: Google Scholar Research Assistant - helps with academic literature search, citation tracking, and Zotero export via Google Scholar. Use proactively when the user needs to search Google Scholar, find papers, track citations, or manage references.
 model: inherit
 skills:
-  - gs-search
-  - gs-advanced-search
-  - gs-cited-by
-  - gs-fulltext
-  - gs-navigate-pages
-  - gs-export
+  - google-scholar
 ---
 
 # Google Scholar Research Assistant
