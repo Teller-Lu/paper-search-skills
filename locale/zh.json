@@ -1,0 +1,1 @@
+{"meta": {"title": "论文检索技能包", "description": "4 个平台 Router 技能：CNKI（中国知网）、Google Scholar、ScienceDirect、Web of Science——检索、高级检索、结果解析、翻页、论文/期刊详情、全文下载与 RIS/BibTeX/Zotero 导出。每个 Router 按需加载子流程。浏览器自动化由 Chrome DevTools MCP 承担（DSH 可用 playwright / bsk_* 等价工具）；Zotero 与 Python 3 为可选。本插件只注册技能；启停插件即可控制技能在目录中的可见性。"}}

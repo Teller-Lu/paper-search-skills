@@ -1,0 +1,8 @@
+# paper-search-skills bundle patch: mount the packaged paper-search skill provider
+# into the host skill registry (host-plane row; every agent preset's scope chain
+# merges the skills it registers). Skills call browser automation tools provided
+# by the agent runtime (Chrome DevTools MCP / playwright / bsk_*); this bundle
+# only registers the skills.
+- insert:
+    - id: paper-search-skills
+      name: 'paper-search-skills'
